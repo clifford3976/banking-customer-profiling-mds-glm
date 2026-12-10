@@ -1,0 +1,10 @@
+  grupo                                 modelo               RMSE    MAE     R2 nota 
+  <fct>                                 <chr>               <dbl>  <dbl>  <dbl> <chr>
+1 Empleado / Con nómina                 GLM Gamma clásico 108877. 54029. 0.301  NA   
+2 Empleado / Con nómina                 GLM Gamma con MDS  86548. 54672. 0.432  NA   
+3 Empleado / Sin nómina                 GLM Gamma clásico 148373. 85610. 0.304  NA   
+4 Empleado / Sin nómina                 GLM Gamma con MDS 102034. 72308. 0.598  NA   
+5 Independiente/Empresario / Sin nómina GLM Gamma clásico 104422. 71067. 0.434  NA   
+6 Independiente/Empresario / Sin nómina GLM Gamma con MDS 103965. 75337. 0.423  NA   
+7 No laboral activo / Sin nómina        GLM Gamma clásico  24844. 21428. 0.400  NA   
+8 No laboral activo / Sin nómina        GLM Gamma con MDS  28176. 23504. 0.0871 NA  

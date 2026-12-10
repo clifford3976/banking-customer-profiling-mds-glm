@@ -1,0 +1,5 @@
+# A tibble: 2 × 5
+  objetivo    modelo              RMSE    MAE    R2
+  <chr>       <chr>              <dbl>  <dbl> <dbl>
+1 saldo_total GLM Gamma clásico 99716. 62556. 0.443
+2 saldo_total GLM Gamma con MDS 91228. 62267. 0.536

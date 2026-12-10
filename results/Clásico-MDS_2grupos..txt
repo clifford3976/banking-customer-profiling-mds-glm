@@ -1,0 +1,4 @@
+  grupo       modelo              RMSE    MAE    R2
+  <chr>       <chr>              <dbl>  <dbl> <dbl>
+1 Empleado    GLM Gamma con MDS 89951. 60745. 0.538
+2 No empleado GLM Gamma clásico 99286. 63955. 0.448
